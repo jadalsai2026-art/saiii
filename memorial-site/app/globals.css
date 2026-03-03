@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Jost:wght@200;300;400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --pink-light: #fce4ec;
+  --pink-mid:   #f8bbd0;
+  --pink-deep:  #e91e8c;
+  --pink-soft:  #f48fb1;
+  --blue-light: #e3f2fd;
+  --blue-mid:   #bbdefb;
+  --blue-deep:  #1565c0;
+  --blue-soft:  #90caf9;
+  --blue-accent:#42a5f5;
+  --text-dark:  #2d1b2e;
+  --text-mid:   #6b4c6e;
+  --text-soft:  #a07ca3;
+  --white:      #ffffff;
+  --card-bg:    rgba(255,255,255,0.72);
+  --radius:     18px;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Jost', sans-serif;
+  background: linear-gradient(135deg, #fce4ec 0%, #e3f2fd 40%, #fce4ec 70%, #bbdefb 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+/* Floating petals background */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(244,143,177,0.18) 0%, transparent 50%),
+    radial-gradient(circle at 85% 80%, rgba(144,202,249,0.22) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(255,255,255,0.15) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--pink-light); }
+::-webkit-scrollbar-thumb { background: var(--pink-soft); border-radius: 10px; }
